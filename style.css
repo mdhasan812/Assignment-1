@@ -1,0 +1,649 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body{
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+nav{
+  width: 100%;
+  padding: 1rem;
+  background-color: white;
+}
+
+.main{
+  display: flex;
+  justify-content: space-between;
+  margin-top:1rem ;
+}
+.main img{
+  height:38px ;
+  width: 200px;
+  margin-left:1rem ;
+  
+}
+.link{
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+.link a{
+  font-size: 22px;
+  text-decoration: none;
+  font-weight: 500;
+  color:#000000;
+}
+.btn{
+  margin-right: 2.5rem;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+}
+.one{
+  padding:8px 16px;
+  font-size: 15px;
+  font-weight: 500;
+  
+  background-color:#F1F1F1;
+  border-radius: 18px;
+  border: none;
+  
+}
+
+.two{
+  background-color: #000000;
+  color: white;
+  font-size: 14px;
+  padding: 9px 14px;
+  border-radius: 18px;
+}
+.btn i{
+  font-size: 20px;
+}
+
+/* Hero section */
+
+
+
+.hero{
+  height: 760px;
+  width: 100%;
+  background-image: url(images/Rectangle\ 1.png);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+   justify-content: center;
+  align-items: center; 
+  flex-direction: column;
+  z-index: 1;
+}
+
+.find{
+  background-color: white;
+  padding: 15px;
+  width: 50%;
+  height: 250px;
+  text-align: center;
+   /* margin-top: auto;
+   margin-bottom: auto; */
+  
+}
+.find h2{
+  font-size:45px;
+  font-weight: bold;
+  margin-bottom: 2rem;
+}
+
+.form{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  gap: 1rem;
+  
+}
+
+.form select{
+  padding: 7px 33px 7px 6px;
+  border: none;
+  background-color:#ECECEC ;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.how{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+   margin-right:40px;
+}
+
+.how input{
+ padding: 7px;
+ width: 350px;
+  border: none;
+  background-color:#ECECEC ;
+  border-radius: 5px;
+  font-weight: bold;
+  text-align: center;
+ 
+
+}
+
+.offer{
+  padding: 7px 23px;
+  border-radius: 14px;
+  background-color: #00EBC7;
+  font-weight: 500;
+  border: none;
+
+ 
+}
+.Why{
+  margin-top: 50px;
+}
+.Zappers{
+  padding: 5px;
+  border: 1px solid white;
+  border-radius: 18px;
+  background-color: gray;
+  color: white;
+}
+
+.buy{
+  background-color: #FDE24F;
+  width: 100%;
+  height: 300px;
+}
+.no{
+  text-align: center;
+  padding-top: 50px;
+  margin-bottom: 50px;
+  font-size: 22px;
+}
+.pic{
+width: 100%;
+display: flex;
+  justify-content: center;
+}
+.pic img{
+  object-fit: cover;
+}
+
+
+/* Features */
+
+.Features{
+  width: 100%;
+  /* height: 280px; */
+  padding: 20px;
+  
+
+}
+
+.Features h2{
+  font-size: 30px;
+  font-weight: 550;
+  padding: 40px;
+}
+
+.gride{
+  display: grid;
+ grid-template-columns: repeat(3,1fr);
+ gap: 2rem;
+  
+}
+.card{
+ width: 400px;
+ 
+ padding: 40px 0 40px 40px;
+ display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* height: 300px; */
+ 
+}
+.card img{
+  font-size: 35px;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  margin-bottom: 1rem;
+
+}
+
+.secured{
+width: 300px;
+text-align: center;
+}
+
+
+.secured h4{
+ font-size: 15px;
+ font-weight:600;
+ padding: 9px;
+}
+.secured p{
+  color: gray;
+  font-size: 13px;
+  padding-bottom: 8px;
+
+}
+
+.link-div{
+   margin-top: 20px; 
+  
+
+}
+.link-div a{
+  color: #000000;
+}
+
+
+
+
+.think-btn{
+  display: block;
+  margin: 0 auto;
+  padding: 5px 7px;
+  /* display: flex;
+  justify-content: center; */
+  border: 1px solid black;
+  color: black;
+  border-radius: 12px;
+  background-color: white;
+
+
+}
+
+
+
+/* Buy and Sell forme section */
+
+.css1{
+  width: 100%;
+  padding: 20px;
+}
+.buy1{
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 2rem;
+  justify-content: center;
+  align-items: center;
+  padding-top: 3.5rem;
+  padding-left: 3rem;
+  
+}
+.buy1-gridee{
+  width: 70%;
+}
+
+
+
+.buy1-gridee h3{
+   padding-bottom: 2rem;
+   font-size: 20px;
+   padding-left: 1rem;
+  
+   
+
+}
+
+.formal{
+  width: 500px;
+  height: 90px;
+  border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  /* padding-bottom: 1rem; */
+  margin-bottom: 1rem;
+
+}
+.formal img{
+  width: 3.5rem;
+  padding-right:9px ;
+}
+
+.view-buys{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.View{
+  font-size: 12px;
+  border-radius: 9px;
+  border: 1px solid black;
+  color: white;
+  background-color: #000000;
+  padding: 6px;
+  
+}
+
+
+.sing{
+  width: 100%;
+  height: 40vh;
+  background-color:#CFBAFF ;
+  margin-top: 2rem;
+ 
+}
+.Sign-heading{
+ padding:50px;
+ text-align: center;
+
+
+}
+.sing-btn{
+ display: flex;
+ justify-content: center;
+ align-items: center;
+}
+.sing-btn button{
+  padding: 5px 10px;
+  border-radius: 12px;
+  background-color: black;
+  color: white;
+}
+
+/* last-section" */
+.last-section{
+  width: 100%;
+  background-color: #000000;
+  padding:20px ;
+  
+}
+
+.last-gride{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 1rem;
+}
+.girde-content{
+  width: 74%;
+  margin: 0 auto;
+  padding: 5px 0;
+}
+
+.text{
+  flex:1;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  padding-top: 1rem;
+}
+.text img{
+ 
+ width:50px;
+}
+.text h5{
+  padding-bottom: 1rem;
+}
+.text a{
+  padding-bottom: 5px;
+  text-decoration: none;
+  color: white;
+  font-size: 11px;
+}
+
+/* footer */
+
+.footer{
+  width: 100%;
+  height: 50px;
+  font-size: 8px;
+  background-color: black;
+}
+.footer p{
+  color: white;
+  padding: 10px;
+
+}
+
+/* Responsive */
+
+@media (max-width:480px){
+
+  
+nav{
+  /* width: 100%; */
+ background-color: white;
+}
+
+.main{
+  display: flex;
+  margin-right: 10px;
+  
+}
+
+
+.main img{
+  width: 80px;
+  height: 38px;
+ 
+  
+}
+
+.link{
+display: none;
+  
+}
+
+
+.btn{
+  display:flex;
+  margin-right: 5rem;
+}
+
+.one{
+  
+  font-size: 10px;
+  font-weight: 500;
+  
+}
+
+.two{
+  background-color: #000000;
+  color: white;
+  font-size: 10px;
+    padding: 4px 4px;
+ 
+}
+.btn i{
+  font-size: 12px;
+}
+
+
+.hero{
+  height: 560px;
+  width: 100%;
+
+  display: flex;
+   justify-content: center;
+  align-items: center; 
+  flex-direction: column;
+ 
+}
+
+
+.find{
+  background-color: white;
+  padding: 7px;
+  width: 50%;
+  height: 350px;
+  text-align: center;
+   /* margin-top: auto;
+   margin-bottom: auto; */
+  
+}
+.find h2{
+  font-size:20px;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+
+.form{
+  display: flex;
+  flex-direction: column;
+ margin-bottom: 0.5rem;
+
+  
+}
+
+.form select{
+  padding: 3px;
+  
+}
+
+
+
+.how{
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+
+}
+
+.how input{
+ padding: 4px;
+ width: 110px;
+ 
+
+}
+
+.offer{
+  padding: 4px 7px;
+}
+
+
+.buy{
+  background-color: #FDE24F;
+  width: 100%;
+  height: 140px;
+}
+.no{
+  text-align: center;
+  padding-top: 5px;
+  margin-bottom: 7px;
+  font-size:11px;
+}
+.pic img{
+width:90%;
+object-fit: cover;
+padding-top: 20px;
+
+}
+
+
+
+
+.Features{
+  width: 100%;
+  /* height: 280px; */
+  padding: 9px;
+  
+
+}
+
+.Features h2{
+  font-size: 18px;
+  font-weight: 500;
+  padding: 20px 30px;
+}
+
+.gride{
+  
+ grid-template-columns: repeat(1,1fr);
+ /* gap: 2rem; */
+  
+}
+.card{
+ width: 400px;
+ 
+ padding: 40px 0 ;
+ /* display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column; */
+  /* height: 300px; */
+ 
+}
+.card img{
+  font-size: 35px;
+  /* display: flex;
+  justify-content: center;
+  align-items: center; */
+  margin-bottom: 1rem;
+
+}
+.link-div a{
+  color: #000000;
+  font-size: 13px;
+}
+
+
+
+
+.buy1{
+
+  grid-template-columns: repeat(1,1fr);
+
+  padding-top: 3.5rem;
+
+  
+}
+.buy1-gridee{
+  width: 70%;
+}
+
+
+
+.buy1-gridee h3{
+   padding-bottom: 2rem;
+   font-size: 20px;
+   padding-left:2.5rem;
+  
+   
+
+}
+
+.formal{
+  width: 350px;
+  height: 90px;
+  /* border: 1px solid black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem; */
+  /* padding-bottom: 1rem; */
+  margin-bottom: 1rem;
+
+}
+.formal img{
+  width: 2.3rem;
+  padding-right:5px ;
+  padding-left: 5px;
+}
+
+.formal p{
+  font-size: 11px;
+}
+
+
+
+
+
+
+
+}
+ 
+
